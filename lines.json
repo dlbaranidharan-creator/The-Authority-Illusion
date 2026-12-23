@@ -1,0 +1,21 @@
+[
+{"id":"e1","who":"expert","voice":"am_fenrir","speed":1.0,"text":"Trust me, I'm a doctor!"},
+{"id":"e2","who":"expert","voice":"am_fenrir","speed":1.0,"text":"Trust me, I'm a professor!"},
+{"id":"e3","who":"expert","voice":"am_fenrir","speed":1.0,"text":"Trust me, I'm the captain!"},
+{"id":"w1","who":"wolf","voice":"bm_george","speed":1.0,"text":"A minute ago, he was a doctor."},
+{"id":"g1","who":"groom","voice":"am_puck","speed":1.08,"text":"Three days, Wolf! And every wedding needs cigarettes."},
+{"id":"w2","who":"wolf","voice":"bm_george","speed":0.95,"text":"Says who?"},
+{"id":"g2","who":"groom","voice":"am_puck","speed":1.05,"text":"Everybody! If doctors smoke them, they're good enough for my guests."},
+{"id":"n1","who":"wolf","voice":"bm_george","speed":1.02,"text":"Nineteen twenty-six. A tobacco company sends free cartons to thousands of doctors, with a survey inside."},
+{"id":"n2","who":"wolf","voice":"bm_george","speed":0.98,"text":"Nobody asked what the doctors had been paid. The cartons were the payment."},
+{"id":"n3","who":"wolf","voice":"bm_george","speed":0.95,"text":"Nineteen sixty-nine. A confidential memo. Doubt is our product."},
+{"id":"n4","who":"wolf","voice":"bm_george","speed":0.98,"text":"It worked for decades. Until August seventeenth, two thousand and six."},
+{"id":"n5","who":"wolf","voice":"bm_george","speed":1.02,"text":"It even works on experts. In the early seventies, an actor gave them a lecture of pure nonsense."},
+{"id":"n6","who":"wolf","voice":"bm_george","speed":0.98,"text":"They had learned nothing. They felt they had learned a lot."},
+{"id":"q0","who":"wolf","voice":"bm_george","speed":1.0,"text":"So, ask three questions."},
+{"id":"q1","who":"wolf","voice":"bm_george","speed":1.0,"text":"Did he show you the proof, or just his title?"},
+{"id":"q2","who":"wolf","voice":"bm_george","speed":1.0,"text":"Who pays the expert?"},
+{"id":"q3","who":"wolf","voice":"bm_george","speed":0.95,"text":"Take off the coat. Is anything left?"},
+{"id":"g3","who":"groom","voice":"am_puck","speed":1.0,"text":"The cruise salesman?"},
+{"id":"w3","who":"wolf","voice":"bm_george","speed":0.92,"text":"Trust is earned with proof. Everything else is a costume."}
+]

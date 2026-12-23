@@ -1,0 +1,6 @@
+node_modules/
+build/frames/
+build/stills/
+build/*.wav
+build/*.log
+__pycache__/
